@@ -1,5 +1,7 @@
 # Evaluating ReID Identity Unlearning under Fine-Tuning
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25452970.svg)](https://doi.org/10.5281/zenodo.25452970)
+
 Code for the paper on the stability of identity unlearning in person re-identification (ReID): how much of the
 suppression of forgotten identities remains when the unlearned model is later adapted under different levels of
 access (modified queries, retrieval pipeline, intermediate features, linear probes, fine-tuning).
@@ -134,6 +136,11 @@ Section 1.
 | `relearn_ctrl`, `relearn_ctrl_x` | benign fine-tuning on the same / another dataset (no target image) |
 | `relearn_k1`, `relearn_k3`, `relearn_k3_x` | relearning with 1 / 3 forget-set images per target (same / other public data) |
 | `probe_*`, `inter*`, `prebn`, `aqe`, `rerank*`, `tta_style`, `flipavg`, `gray`, `upper`, `lower`, `erase` | linear probes, intermediate features, query expansion and re-ranking, test-time augmentation, query edits |
+
+## Archive
+
+This release (v1.0.0) is archived on Zenodo: https://doi.org/10.5281/zenodo.25452970
+(all versions: https://doi.org/10.5281/zenodo.25452969).
 
 ## License
 
