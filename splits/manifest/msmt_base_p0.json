@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "dataset": "msmt17",
+  "data_root": "data",
+  "protocol": "unseen",
+  "num_targets": 0,
+  "num_pretrain_ids": null,
+  "pretrain_seed": 0,
+  "target_seed": 0,
+  "rounds": 1,
+  "hardness_ckpt": null,
+  "min_images": 0,
+  "oreid_targets": 0,
+  "prcc_forget_cam": "C",
+  "prcc_queries": 5,
+  "out": "splits/msmt_base_p0.json",
+  "n_pretrain_ids": 900,
+  "pretrain_ids_hash": "d5dd152907",
+  "n_pretrain": 27875,
+  "n_retain_unlabeled": 4746,
+  "n_forget": 0,
+  "n_query": 11659,
+  "n_gallery": 82161,
+  "n_targets": 0,
+  "n_tgt_query": 0,
+  "n_tgt_gallery": 0
+ },
+ "targets": []
+}

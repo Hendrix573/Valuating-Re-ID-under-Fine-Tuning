@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "dataset": "market1501",
+  "data_root": "data",
+  "protocol": "unseen",
+  "num_targets": 0,
+  "num_pretrain_ids": null,
+  "pretrain_seed": 0,
+  "target_seed": 0,
+  "rounds": 1,
+  "hardness_ckpt": null,
+  "oreid_targets": 0,
+  "out": "splits/market_base_p0.json",
+  "n_pretrain_ids": 600,
+  "pretrain_ids_hash": "3053021aa7",
+  "n_pretrain": 10119,
+  "n_retain_unlabeled": 2817,
+  "n_forget": 0,
+  "n_query": 3368,
+  "n_gallery": 15913,
+  "n_targets": 0
+ },
+ "targets": []
+}

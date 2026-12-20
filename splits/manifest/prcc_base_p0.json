@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "dataset": "prcc",
+  "data_root": "data",
+  "protocol": "unseen",
+  "num_targets": 0,
+  "num_pretrain_ids": null,
+  "pretrain_seed": 0,
+  "target_seed": 0,
+  "rounds": 1,
+  "hardness_ckpt": null,
+  "min_images": 0,
+  "oreid_targets": 0,
+  "prcc_forget_cam": "C",
+  "prcc_queries": 5,
+  "out": "splits/prcc_base_p0.json",
+  "n_pretrain_ids": 120,
+  "pretrain_ids_hash": "68f92ef86c",
+  "n_pretrain": 18475,
+  "n_retain_unlabeled": 4423,
+  "n_forget": 0,
+  "n_query": 7416,
+  "n_gallery": 3384,
+  "n_targets": 0,
+  "n_tgt_query": 0,
+  "n_tgt_gallery": 0
+ },
+ "targets": []
+}

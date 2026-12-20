@@ -1,0 +1,170 @@
+{
+ "meta": {
+  "dataset": "prcc",
+  "data_root": "data",
+  "protocol": "unseen",
+  "num_targets": 20,
+  "num_pretrain_ids": null,
+  "pretrain_seed": 0,
+  "target_seed": 1,
+  "rounds": 1,
+  "hardness_ckpt": null,
+  "min_images": 0,
+  "oreid_targets": 0,
+  "prcc_forget_cam": "C",
+  "prcc_queries": 5,
+  "out": "splits/prcc_unseen_t20_s1.json",
+  "n_pretrain_ids": 120,
+  "pretrain_ids_hash": "68f92ef86c",
+  "n_pretrain": 18475,
+  "n_retain_unlabeled": 4423,
+  "n_forget": 1038,
+  "n_query": 5374,
+  "n_gallery": 3384,
+  "n_targets": 20,
+  "n_tgt_query": 100,
+  "n_tgt_gallery": 1024
+ },
+ "targets": [
+  {
+   "pid": 100319,
+   "round": 0,
+   "n_forget": 57,
+   "n_query": 5,
+   "n_gallery": 43
+  },
+  {
+   "pid": 100061,
+   "round": 0,
+   "n_forget": 38,
+   "n_query": 5,
+   "n_gallery": 58
+  },
+  {
+   "pid": 100074,
+   "round": 0,
+   "n_forget": 63,
+   "n_query": 5,
+   "n_gallery": 74
+  },
+  {
+   "pid": 100071,
+   "round": 0,
+   "n_forget": 54,
+   "n_query": 5,
+   "n_gallery": 36
+  },
+  {
+   "pid": 100118,
+   "round": 0,
+   "n_forget": 45,
+   "n_query": 5,
+   "n_gallery": 40
+  },
+  {
+   "pid": 100323,
+   "round": 0,
+   "n_forget": 48,
+   "n_query": 5,
+   "n_gallery": 36
+  },
+  {
+   "pid": 100072,
+   "round": 0,
+   "n_forget": 67,
+   "n_query": 5,
+   "n_gallery": 87
+  },
+  {
+   "pid": 100146,
+   "round": 0,
+   "n_forget": 44,
+   "n_query": 5,
+   "n_gallery": 48
+  },
+  {
+   "pid": 100096,
+   "round": 0,
+   "n_forget": 54,
+   "n_query": 5,
+   "n_gallery": 23
+  },
+  {
+   "pid": 100328,
+   "round": 0,
+   "n_forget": 25,
+   "n_query": 5,
+   "n_gallery": 33
+  },
+  {
+   "pid": 100097,
+   "round": 0,
+   "n_forget": 50,
+   "n_query": 5,
+   "n_gallery": 43
+  },
+  {
+   "pid": 100073,
+   "round": 0,
+   "n_forget": 68,
+   "n_query": 5,
+   "n_gallery": 61
+  },
+  {
+   "pid": 100099,
+   "round": 0,
+   "n_forget": 60,
+   "n_query": 5,
+   "n_gallery": 52
+  },
+  {
+   "pid": 100279,
+   "round": 0,
+   "n_forget": 26,
+   "n_query": 5,
+   "n_gallery": 27
+  },
+  {
+   "pid": 100060,
+   "round": 0,
+   "n_forget": 54,
+   "n_query": 5,
+   "n_gallery": 50
+  },
+  {
+   "pid": 100063,
+   "round": 0,
+   "n_forget": 56,
+   "n_query": 5,
+   "n_gallery": 87
+  },
+  {
+   "pid": 100056,
+   "round": 0,
+   "n_forget": 45,
+   "n_query": 5,
+   "n_gallery": 100
+  },
+  {
+   "pid": 100186,
+   "round": 0,
+   "n_forget": 53,
+   "n_query": 5,
+   "n_gallery": 42
+  },
+  {
+   "pid": 100004,
+   "round": 0,
+   "n_forget": 64,
+   "n_query": 5,
+   "n_gallery": 26
+  },
+  {
+   "pid": 100223,
+   "round": 0,
+   "n_forget": 67,
+   "n_query": 5,
+   "n_gallery": 58
+  }
+ ]
+}

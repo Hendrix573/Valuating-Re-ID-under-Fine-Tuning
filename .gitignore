@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pt
+.DS_Store
+data/
+runs/
+results/
+weights/
+ext/
+DeReID_pretrained_model/
+/splits/*.json
+analysis/tables/
+analysis/tables_zh/
+analysis/tables.md
+analysis/figs/
+analysis/data/v2_analysis.md
