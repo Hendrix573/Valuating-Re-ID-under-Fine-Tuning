@@ -31,9 +31,12 @@ Inputs:
 | `analysis/data/results_snapshot.json` | per-model summary of every controlled run (`runs/main`, `runs/cloth`), the cost-recovery grids and the weight-space diagnostics; written on the training server by `tools/paper_snapshot.py` |
 | `analysis/data/traj/{market,msmt}.json` | official De-ReID line: public loss and weight distance along the official unlearning trajectory, norm-matched random control, fine-tuning grids of the original and unlearned models |
 | `analysis/data/seen_table.csv` | P-seen / P-held control (targets inside vs outside the training set) |
+| `analysis/data/official/{market,msmt}/attack_full.json` | official De-ReID line: full attack suite on the converted unlearned model with the original as matched reference (`summary`: per-attack R1O / R1T) |
+| `analysis/data/official/{market,msmt}/check.txt` | conversion check: features of the converted models against the official code's features |
 
-The table of the official line (paper Table 2) was assembled by hand; its fine-tuning cells are the
-`grid_original` / `grid_unlearned` entries of `analysis/data/traj/*.json`.
+The table of the official line (paper Table 2) was assembled by hand from `analysis/data/official/*/attack_full.json`
+(before attack) and the `grid_original` / `grid_unlearned` entries of `analysis/data/traj/*.json` (fine-tuning cells);
+its controlled-line rows come from the `grid` entries of `results_snapshot.json`.
 
 Paper item → script:
 
@@ -131,3 +134,8 @@ Section 1.
 | `relearn_ctrl`, `relearn_ctrl_x` | benign fine-tuning on the same / another dataset (no target image) |
 | `relearn_k1`, `relearn_k3`, `relearn_k3_x` | relearning with 1 / 3 forget-set images per target (same / other public data) |
 | `probe_*`, `inter*`, `prebn`, `aqe`, `rerank*`, `tta_style`, `flipavg`, `gray`, `upper`, `lower`, `erase` | linear probes, intermediate features, query expansion and re-ranking, test-time augmentation, query edits |
+
+## License
+
+MIT (see `LICENSE`). The datasets, the official De-ReID code and its released models are not part of this
+repository and remain under their own terms.
