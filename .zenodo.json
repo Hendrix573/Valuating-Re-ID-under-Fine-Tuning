@@ -1,0 +1,11 @@
+{
+  "title": "Evaluating ReID Identity Unlearning under Fine-Tuning: code and per-model results",
+  "upload_type": "software",
+  "description": "Code, experiment scripts, split definitions (target lists and checksums) and per-model results for the paper \"Forgotten, Not Gone: Evaluating the Stability of Identity Unlearning in Person Re-Identification under Fine-Tuning\". The scripts in analysis/ regenerate the paper's tables and figures from the released results.",
+  "creators": [
+    {"name": "Zhou, Hua", "affiliation": "School of Artificial Intelligence, Chengdu University of Information Technology"},
+    {"name": "Liu, Qiang", "affiliation": "School of Artificial Intelligence, Chengdu University of Information Technology"}
+  ],
+  "license": "MIT",
+  "keywords": ["person re-identification", "machine unlearning", "fine-tuning", "robustness evaluation"]
+}
