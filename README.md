@@ -49,9 +49,8 @@ Paper item → script:
 | Figures 1–4 | `make_figs.py` |
 
 The snapshot also contains runs that are not part of the aggregates; the inclusion rule in `analysis_v2.py`
-(and the `FORGET` list in `make_tables.py`) selects the 102 models. Runs named `ours` are the attempted
-attack-aware (tamper) training described as an attempted defense in the paper; they are not used in any table or
-figure.
+(and the `FORGET` list in `make_tables.py`) selects the 102 models. Runs named `ours` are an exploratory
+attack-aware (tamper) training that is not reported in the paper; they are not used in any table or figure.
 
 ## 2. Environment
 
@@ -132,7 +131,7 @@ Section 1.
 | `dispersion` with `--wdist` (`wdr`) | Dispersion+WDR |
 | `ga`, `scrub`, `boundary`, `labelaug`, `gslora` | gradient ascent, SCRUB, Boundary Shrink, label augmentation, GS-LoRA |
 | `saner` | SANER-style routing |
-| `rode` (`ours`) | attempted attack-aware (tamper) training |
+| `rode` (`ours`) | exploratory attack-aware (tamper) training, not reported in the paper |
 | `relearn_ctrl`, `relearn_ctrl_x` | benign fine-tuning on the same / another dataset (no target image) |
 | `relearn_k1`, `relearn_k3`, `relearn_k3_x` | relearning with 1 / 3 forget-set images per target (same / other public data) |
 | `probe_*`, `inter*`, `prebn`, `aqe`, `rerank*`, `tta_style`, `flipavg`, `gray`, `upper`, `lower`, `erase` | linear probes, intermediate features, query expansion and re-ranking, test-time augmentation, query edits |
