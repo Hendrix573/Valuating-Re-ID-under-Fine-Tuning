@@ -1,6 +1,6 @@
 # Evaluating ReID Identity Unlearning under Fine-Tuning
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25452970.svg)](https://doi.org/10.5281/zenodo.25452970)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25452969.svg)](https://doi.org/10.5281/zenodo.25452969)
 
 Code for the paper on the stability of identity unlearning in person re-identification (ReID): how much of the
 suppression of forgotten identities remains when the unlearned model is later adapted under different levels of
@@ -138,8 +138,8 @@ Section 1.
 
 ## Archive
 
-This release (v1.0.0) is archived on Zenodo: https://doi.org/10.5281/zenodo.25452970
-(all versions: https://doi.org/10.5281/zenodo.25452969).
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25452969 (concept DOI, resolves to the latest release;
+each release also has its own version DOI on the Zenodo page).
 
 ## License
 
